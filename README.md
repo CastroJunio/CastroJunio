@@ -1,16 +1,17 @@
-## Hi there 👋
+## 👋 Olá, eu sou o Luciano!
 
-<!--
-**CastroJunio/CastroJunio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor em formação | Em transição de carreira  
+📚 Estudando Python e lógica de programação  
+🚀 Focado em aprender na prática e evoluir todos os dias  
 
-Here are some ideas to get you started:
+### 🛠 Tecnologias em aprendizado
+- Python
+- Git e GitHub
+- Lógica de Programação
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Projetos
+- Sistema de Barbearia em Python (em desenvolvimento)
+- Projetos iniciais em Python
+- Exercícios de lógica
+
+📈 Este GitHub representa minha evolução diária na área de TI.
